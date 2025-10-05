@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To My Love</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom right, #ffe6eb, #fff5f7);
+      color: #333;
+      text-align: center;
+    }
+    header {
+      background: url('your-cover-photo.jpg') center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+    header h1 {
+      font-size: 3em;
+      font-family: 'Brush Script MT', cursive;
+    }
+    section {
+      padding: 50px 20px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    .love-letter {
+      font-size: 1.2em;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 0 auto;
+      font-style: italic;
+    }
+    footer {
+      padding: 30px;
+      background: #ffccd5;
+      font-family: 'Brush Script MT', cursive;
+      font-size: 1.5em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>To My Love</h1>
+    <p>Forever starts with us ❤️</p>
+  </header>
+
+  <section>
+    <h2>Our Memories</h2>
+    <div class="gallery">
+      <img src="photo1.jpg" alt="Us together">
+      <img src="photo2.jpg" alt="Memories">
+      <img src="photo3.jpg" alt="Love">
+      <!-- Add more photos -->
+    </div>
+  </section>
+
+  <section>
+    <h2>My Love Letter to You</h2>
+    <p class="love-letter">
+      From the moment I met you, my world has been brighter. Every smile, every laugh, every little moment with you is a treasure I hold close to my heart. Thank you for being my partner, my best friend, and my forever love.
+    </p>
+  </section>
+
+  <footer>
+    Forever Yours, [Your Name]
+  </footer>
+</body>
+</html>
